@@ -2,7 +2,7 @@
 
 **Cybersecurity | Web Application Security | Security Research | Automation**
 
-[Portfolio](https://ilias1988.me/) · [DaySec](https://daysec.org/) · [LinkedIn](https://www.linkedin.com/in/ilias-georgopoulos-b491a3371/)
+[Portfolio](https://ilias1988.me/) · [LinkedIn](https://www.linkedin.com/in/ilias-georgopoulos-b491a3371/)
 
 ---
 
@@ -12,7 +12,6 @@ I build security tools, maintain open-source learning resources, and publish tec
 
 ## Publishing and hands-on research
 
-- **[DaySec](https://daysec.org/)** is my cybersecurity publication for security news, vulnerability updates, threat analysis, and practical guides. Its [cybersecurity glossary](https://daysec.org/glossary/) makes technical terms easier to navigate.
 - **[Portfolio](https://ilias1988.me/)** brings together my projects, [security research and labs](https://ilias1988.me/labs/), and [Hack The Box write-ups](https://ilias1988.me/writeups/) covering machines, challenges, Sherlocks, and Pro Labs. I publish new Hack The Box write-ups daily, sharing only content that is eligible for public release under Hack The Box's rules, including retired content.
 
 ## Featured open-source projects
@@ -45,4 +44,4 @@ I continue to sharpen these skills through Hack The Box, TryHackMe, PentesterLab
 
 ## Connect
 
-[Explore my portfolio](https://ilias1988.me/) · [Read DaySec](https://daysec.org/) · [Find me on LinkedIn](https://www.linkedin.com/in/ilias-georgopoulos-b491a3371/)
+[Explore my portfolio](https://ilias1988.me/) · [Find me on LinkedIn](https://www.linkedin.com/in/ilias-georgopoulos-b491a3371/)
